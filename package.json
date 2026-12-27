@@ -1,0 +1,9 @@
+{
+  "name": "cin-checker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser-based Indian CIN and LLPIN format checker",
+  "scripts": { "test": "node --test", "start": "python3 -m http.server 8000" },
+  "engines": { "node": ">=20" }
+}
